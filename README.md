@@ -1,13 +1,7 @@
 # petascalelabs-lab-setup
 
 Lab environments for the courses on [petascalelabs](https://petascalelabs.com) /
-`data-learning`. This repo holds **only the *how to run***: Dockerfiles,
-`docker-compose.yml`, datasets, and setup/verify/teardown scripts.
-
-It deliberately contains **no lesson prose, hints, sample answers, or Aha
-callouts**. Those live in the `data-learning` repo, which is what powers the
-website. See `data-learning/docs/course-authoring.md` for the wall between the
-two repos.
+`data-learning`. 
 
 ## Layout
 

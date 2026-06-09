@@ -1,0 +1,20 @@
+lowercaseOutputName: true
+lowercaseOutputLabelNames: true
+rules:
+  - pattern: "kafka.server<type=BrokerTopicMetrics, name=(BytesInPerSec|BytesOutPerSec|MessagesInPerSec)><>OneMinuteRate"
+    name: "kafka_server_brokertopicmetrics_$1_1m"
+    type: GAUGE
+  - pattern: "kafka.server<type=ReplicaManager, name=(UnderReplicatedPartitions|UnderMinIsrPartitionCount|IsrShrinksPerSec|IsrExpandsPerSec)><>Value"
+    name: "kafka_server_replicamanager_$1"
+    type: GAUGE
+  - pattern: "kafka.network<type=RequestMetrics, name=(RequestsPerSec|TotalTimeMs), request=(Produce|FetchConsumer|FetchFollower)><>(.*)"
+    name: "kafka_network_request_$1_$3"
+    labels:
+      request: "$2"
+    type: GAUGE
+  - pattern: "kafka.controller<type=KafkaController, name=ActiveControllerCount><>Value"
+    name: "kafka_controller_active"
+    type: GAUGE
+  - pattern: "kafka.server<type=KafkaRequestHandlerPool, name=RequestHandlerAvgIdlePercent><>OneMinuteRate"
+    name: "kafka_server_requesthandler_avgidlepercent_1m"
+    type: GAUGE

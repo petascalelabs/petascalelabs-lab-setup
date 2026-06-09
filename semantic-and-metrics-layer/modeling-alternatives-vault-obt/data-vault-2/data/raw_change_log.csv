@@ -1,0 +1,336 @@
+customer_id,changed_at,column_name,old_value,new_value
+305,2025-02-01,customer_name,Old Name,Sara Diaz
+448,2025-02-02,region,EU,LATAM
+152,2025-02-03,customer_name,Old Name,Sara Park
+402,2025-02-04,customer_email,old402@x.example,user402@theworldshop.example
+60,2025-02-05,segment,silver,gold
+152,2025-02-05,customer_email,old152@x.example,user152@theworldshop.example
+491,2025-02-05,customer_name,Old Name,Mara Kone
+88,2025-02-07,customer_name,Old Name,Wei Kone
+418,2025-02-08,segment,gold,silver
+491,2025-02-08,region,LATAM,EU
+88,2025-02-09,segment,gold,bronze
+266,2025-02-09,customer_email,old266@x.example,user266@theworldshop.example
+351,2025-02-09,customer_name,Old Name,Mara Roy
+417,2025-02-09,customer_email,old417@x.example,user417@theworldshop.example
+219,2025-02-10,customer_name,Old Name,Priya Shah
+499,2025-02-13,customer_name,Old Name,Mara Diaz
+286,2025-02-15,region,LATAM,NA
+388,2025-02-16,segment,gold,silver
+427,2025-02-16,customer_email,old427@x.example,user427@theworldshop.example
+478,2025-02-16,customer_email,old478@x.example,user478@theworldshop.example
+232,2025-02-18,customer_email,old232@x.example,user232@theworldshop.example
+152,2025-02-19,customer_name,Old Name,Ana Kone
+44,2025-02-20,customer_name,Old Name,Dev Diaz
+496,2025-02-20,customer_name,Old Name,Mara Silva
+312,2025-02-21,segment,gold,silver
+446,2025-02-22,region,LATAM,NA
+292,2025-02-23,segment,gold,bronze
+14,2025-03-03,region,APAC,NA
+255,2025-03-04,region,LATAM,APAC
+426,2025-03-05,region,LATAM,NA
+132,2025-03-06,segment,bronze,gold
+232,2025-03-07,segment,silver,gold
+427,2025-03-08,segment,silver,gold
+102,2025-03-09,region,APAC,LATAM
+36,2025-03-12,segment,silver,bronze
+371,2025-03-12,customer_name,Old Name,Kojo Abara
+464,2025-03-14,customer_name,Old Name,Dev Roy
+340,2025-03-15,region,APAC,NA
+225,2025-03-17,region,APAC,LATAM
+407,2025-03-17,segment,silver,bronze
+3,2025-03-19,customer_name,Old Name,Ravi Shah
+253,2025-03-19,region,NA,APAC
+407,2025-03-24,region,EU,APAC
+9,2025-03-26,customer_email,old9@x.example,user9@theworldshop.example
+414,2025-03-27,segment,bronze,silver
+291,2025-03-29,customer_name,Old Name,Wei Abara
+42,2025-04-04,customer_email,old42@x.example,user42@theworldshop.example
+218,2025-04-04,segment,gold,silver
+134,2025-04-07,customer_name,Old Name,Wei Diaz
+414,2025-04-09,segment,gold,silver
+425,2025-04-09,region,LATAM,APAC
+16,2025-04-11,region,LATAM,EU
+34,2025-04-11,customer_email,old34@x.example,user34@theworldshop.example
+268,2025-04-12,customer_email,old268@x.example,user268@theworldshop.example
+150,2025-04-14,customer_name,Old Name,Mara Abara
+435,2025-04-16,customer_email,old435@x.example,user435@theworldshop.example
+65,2025-04-19,region,EU,NA
+152,2025-04-19,region,EU,LATAM
+162,2025-04-19,customer_name,Old Name,Sara Roy
+41,2025-04-21,segment,gold,bronze
+340,2025-04-21,customer_email,old340@x.example,user340@theworldshop.example
+464,2025-04-24,region,EU,NA
+414,2025-04-25,customer_name,Old Name,Wei Abara
+243,2025-04-27,customer_name,Old Name,Mara Abara
+435,2025-04-30,region,APAC,NA
+459,2025-05-06,segment,bronze,gold
+16,2025-05-07,segment,bronze,silver
+225,2025-05-07,segment,bronze,silver
+253,2025-05-07,region,NA,EU
+253,2025-05-09,customer_email,old253@x.example,user253@theworldshop.example
+60,2025-05-10,customer_email,old60@x.example,user60@theworldshop.example
+480,2025-05-14,region,LATAM,NA
+130,2025-05-17,customer_email,old130@x.example,user130@theworldshop.example
+246,2025-05-19,customer_name,Old Name,Sara Ng
+250,2025-05-20,segment,silver,gold
+445,2025-05-22,customer_email,old445@x.example,user445@theworldshop.example
+42,2025-05-25,region,APAC,LATAM
+385,2025-05-25,region,EU,NA
+227,2025-05-27,region,LATAM,NA
+338,2025-05-27,region,APAC,NA
+257,2025-05-30,customer_email,old257@x.example,user257@theworldshop.example
+268,2025-05-30,customer_name,Old Name,Priya Diaz
+453,2025-05-30,region,LATAM,APAC
+50,2025-05-31,region,LATAM,NA
+110,2025-05-31,customer_name,Old Name,Dev Cohen
+225,2025-06-03,customer_email,old225@x.example,user225@theworldshop.example
+426,2025-06-04,customer_name,Old Name,Mara Ng
+134,2025-06-07,segment,gold,bronze
+266,2025-06-10,segment,silver,bronze
+459,2025-06-12,region,NA,EU
+102,2025-06-16,region,APAC,LATAM
+15,2025-06-17,customer_name,Old Name,Luca Diaz
+257,2025-06-17,customer_email,old257@x.example,user257@theworldshop.example
+291,2025-06-18,segment,silver,bronze
+407,2025-06-18,region,NA,APAC
+218,2025-06-20,customer_email,old218@x.example,user218@theworldshop.example
+356,2025-06-21,region,LATAM,EU
+464,2025-06-22,region,APAC,NA
+461,2025-06-23,region,NA,APAC
+294,2025-06-24,segment,silver,bronze
+197,2025-06-26,region,APAC,LATAM
+20,2025-06-27,region,LATAM,NA
+292,2025-06-27,customer_name,Old Name,Ines Cohen
+16,2025-06-28,segment,bronze,silver
+474,2025-06-29,region,APAC,EU
+351,2025-07-01,segment,gold,silver
+428,2025-07-02,segment,gold,bronze
+356,2025-07-03,customer_email,old356@x.example,user356@theworldshop.example
+496,2025-07-06,customer_email,old496@x.example,user496@theworldshop.example
+343,2025-07-07,region,LATAM,EU
+427,2025-07-07,segment,gold,bronze
+51,2025-07-08,customer_name,Old Name,Wei Silva
+253,2025-07-09,customer_name,Old Name,Ana Ng
+255,2025-07-09,segment,silver,gold
+469,2025-07-09,segment,bronze,gold
+312,2025-07-15,customer_name,Old Name,Mara Roy
+330,2025-07-15,segment,silver,bronze
+491,2025-07-18,customer_name,Old Name,Kojo Fox
+304,2025-07-21,segment,bronze,silver
+172,2025-07-23,customer_name,Old Name,Tom Ito
+408,2025-07-23,region,NA,EU
+323,2025-07-25,region,APAC,NA
+286,2025-07-26,customer_name,Old Name,Tom Cohen
+478,2025-07-26,region,LATAM,NA
+161,2025-07-27,segment,gold,silver
+225,2025-07-30,customer_email,old225@x.example,user225@theworldshop.example
+469,2025-07-30,region,NA,APAC
+232,2025-07-31,customer_name,Old Name,Mara Diaz
+259,2025-08-02,region,NA,EU
+435,2025-08-02,customer_name,Old Name,Mara Ng
+428,2025-08-07,segment,gold,bronze
+414,2025-08-08,region,NA,EU
+34,2025-08-09,region,NA,EU
+32,2025-08-10,segment,bronze,gold
+313,2025-08-10,customer_name,Old Name,Dev Ito
+420,2025-08-10,customer_name,Old Name,Luca Kone
+90,2025-08-13,segment,bronze,silver
+166,2025-08-14,segment,silver,bronze
+172,2025-08-14,customer_name,Old Name,Noor Park
+49,2025-08-15,segment,silver,bronze
+330,2025-08-16,region,APAC,NA
+36,2025-08-17,customer_name,Old Name,Luca Ito
+150,2025-08-17,customer_name,Old Name,Priya Roy
+65,2025-08-18,customer_name,Old Name,Priya Ng
+60,2025-08-19,segment,bronze,silver
+417,2025-08-24,region,APAC,EU
+65,2025-08-25,segment,silver,bronze
+161,2025-08-26,region,EU,LATAM
+2,2025-08-27,customer_name,Old Name,Tom Park
+484,2025-08-28,customer_email,old484@x.example,user484@theworldshop.example
+356,2025-08-29,region,EU,APAC
+427,2025-08-29,customer_email,old427@x.example,user427@theworldshop.example
+497,2025-08-30,customer_name,Old Name,Ravi Diaz
+301,2025-09-03,customer_email,old301@x.example,user301@theworldshop.example
+88,2025-09-05,customer_email,old88@x.example,user88@theworldshop.example
+2,2025-09-09,customer_email,old2@x.example,user2@theworldshop.example
+445,2025-09-12,customer_email,old445@x.example,user445@theworldshop.example
+231,2025-09-15,region,LATAM,NA
+333,2025-09-15,region,NA,LATAM
+499,2025-09-15,segment,gold,bronze
+301,2025-09-17,region,LATAM,EU
+44,2025-09-18,customer_name,Old Name,Wei Ng
+292,2025-09-21,region,EU,LATAM
+435,2025-09-21,customer_email,old435@x.example,user435@theworldshop.example
+14,2025-09-22,customer_email,old14@x.example,user14@theworldshop.example
+404,2025-09-22,region,EU,NA
+301,2025-09-27,region,EU,NA
+333,2025-09-27,segment,bronze,silver
+371,2025-09-28,segment,gold,bronze
+243,2025-09-29,customer_email,old243@x.example,user243@theworldshop.example
+204,2025-09-30,customer_name,Old Name,Mara Ng
+134,2025-10-03,segment,bronze,gold
+197,2025-10-03,customer_name,Old Name,Priya Fox
+41,2025-10-04,customer_name,Old Name,Tom Shah
+197,2025-10-04,customer_email,old197@x.example,user197@theworldshop.example
+446,2025-10-04,segment,gold,bronze
+453,2025-10-04,region,EU,NA
+204,2025-10-05,customer_name,Old Name,Tom Kone
+60,2025-10-07,customer_name,Old Name,Ines Ng
+243,2025-10-07,region,EU,NA
+41,2025-10-08,segment,bronze,gold
+426,2025-10-08,customer_name,Old Name,Tom Silva
+323,2025-10-09,customer_name,Old Name,Priya Abara
+317,2025-10-10,region,EU,APAC
+14,2025-10-11,segment,bronze,gold
+304,2025-10-13,customer_email,old304@x.example,user304@theworldshop.example
+405,2025-10-14,customer_name,Old Name,Dev Park
+490,2025-10-14,customer_name,Old Name,Dev Silva
+499,2025-10-15,region,NA,EU
+259,2025-10-16,customer_name,Old Name,Kojo Ito
+41,2025-10-20,region,LATAM,NA
+259,2025-10-24,customer_name,Old Name,Luca Diaz
+469,2025-10-25,segment,gold,silver
+407,2025-10-27,region,APAC,LATAM
+259,2025-10-28,region,NA,APAC
+461,2025-10-28,region,EU,LATAM
+44,2025-10-30,segment,silver,gold
+491,2025-10-30,segment,silver,bronze
+227,2025-11-02,segment,gold,silver
+412,2025-11-03,region,NA,LATAM
+474,2025-11-06,region,APAC,NA
+218,2025-11-07,region,APAC,LATAM
+385,2025-11-07,customer_name,Old Name,Dev Park
+243,2025-11-09,customer_email,old243@x.example,user243@theworldshop.example
+292,2025-11-09,region,APAC,NA
+195,2025-11-11,segment,gold,bronze
+330,2025-11-11,segment,gold,bronze
+448,2025-11-13,segment,silver,bronze
+219,2025-11-14,customer_name,Old Name,Priya Ng
+427,2025-11-14,region,APAC,NA
+388,2025-11-18,segment,gold,bronze
+204,2025-11-20,customer_email,old204@x.example,user204@theworldshop.example
+219,2025-11-20,segment,gold,bronze
+418,2025-11-22,region,APAC,NA
+291,2025-11-23,segment,gold,bronze
+402,2025-11-25,region,APAC,NA
+102,2025-11-26,region,NA,EU
+484,2025-11-29,customer_email,old484@x.example,user484@theworldshop.example
+305,2025-12-01,segment,bronze,silver
+49,2025-12-05,customer_email,old49@x.example,user49@theworldshop.example
+491,2025-12-06,customer_email,old491@x.example,user491@theworldshop.example
+150,2025-12-08,region,NA,LATAM
+340,2025-12-09,region,APAC,EU
+425,2025-12-10,region,EU,LATAM
+453,2025-12-10,customer_email,old453@x.example,user453@theworldshop.example
+65,2025-12-11,segment,gold,silver
+474,2025-12-11,customer_email,old474@x.example,user474@theworldshop.example
+49,2025-12-15,segment,silver,bronze
+417,2025-12-18,customer_email,old417@x.example,user417@theworldshop.example
+225,2025-12-21,customer_email,old225@x.example,user225@theworldshop.example
+16,2025-12-24,customer_name,Old Name,Luca Ng
+132,2025-12-24,customer_name,Old Name,Tom Abara
+255,2025-12-24,customer_name,Old Name,Dev Cohen
+219,2025-12-27,customer_name,Old Name,Wei Kone
+134,2025-12-31,customer_name,Old Name,Tom Ito
+426,2025-12-31,region,NA,LATAM
+418,2026-01-06,customer_email,old418@x.example,user418@theworldshop.example
+142,2026-01-09,customer_name,Old Name,Priya Fox
+130,2026-01-11,customer_email,old130@x.example,user130@theworldshop.example
+227,2026-01-11,region,NA,APAC
+464,2026-01-11,segment,silver,gold
+246,2026-01-12,customer_name,Old Name,Ines Ng
+461,2026-01-12,customer_name,Old Name,Noor Park
+60,2026-01-13,region,EU,LATAM
+292,2026-01-15,customer_email,old292@x.example,user292@theworldshop.example
+385,2026-01-15,customer_email,old385@x.example,user385@theworldshop.example
+42,2026-01-17,segment,silver,gold
+497,2026-01-18,customer_email,old497@x.example,user497@theworldshop.example
+14,2026-01-20,customer_email,old14@x.example,user14@theworldshop.example
+338,2026-01-20,region,NA,APAC
+291,2026-01-21,customer_email,old291@x.example,user291@theworldshop.example
+14,2026-01-22,customer_name,Old Name,Tom Silva
+44,2026-01-22,customer_email,old44@x.example,user44@theworldshop.example
+218,2026-01-22,segment,bronze,silver
+330,2026-01-23,customer_name,Old Name,Noor Cohen
+166,2026-01-25,customer_name,Old Name,Kojo Cohen
+255,2026-01-27,customer_name,Old Name,Mara Fox
+172,2026-01-28,customer_email,old172@x.example,user172@theworldshop.example
+478,2026-01-28,segment,gold,bronze
+20,2026-01-30,region,EU,LATAM
+76,2026-01-30,region,EU,LATAM
+317,2026-01-30,customer_email,old317@x.example,user317@theworldshop.example
+445,2026-01-30,region,APAC,EU
+470,2026-01-30,customer_name,Old Name,Luca Abara
+232,2026-01-31,segment,bronze,gold
+266,2026-01-31,customer_name,Old Name,Sara Cohen
+166,2026-02-01,segment,bronze,silver
+480,2026-02-02,customer_email,old480@x.example,user480@theworldshop.example
+325,2026-02-05,segment,gold,silver
+338,2026-02-08,customer_name,Old Name,Mara Cohen
+325,2026-02-09,customer_email,old325@x.example,user325@theworldshop.example
+232,2026-02-10,segment,silver,bronze
+291,2026-02-10,customer_name,Old Name,Sara Diaz
+218,2026-02-16,customer_email,old218@x.example,user218@theworldshop.example
+304,2026-02-16,segment,silver,gold
+417,2026-02-16,segment,bronze,silver
+340,2026-02-18,region,EU,APAC
+499,2026-02-19,customer_name,Old Name,Kojo Diaz
+44,2026-02-25,customer_name,Old Name,Dev Diaz
+417,2026-02-25,customer_email,old417@x.example,user417@theworldshop.example
+246,2026-02-26,customer_name,Old Name,Sara Abara
+257,2026-02-26,customer_email,old257@x.example,user257@theworldshop.example
+50,2026-02-27,customer_name,Old Name,Wei Roy
+402,2026-02-27,customer_name,Old Name,Mara Ito
+453,2026-03-01,customer_name,Old Name,Dev Silva
+496,2026-03-01,region,LATAM,APAC
+464,2026-03-05,region,LATAM,NA
+253,2026-03-11,customer_email,old253@x.example,user253@theworldshop.example
+402,2026-03-11,segment,gold,silver
+414,2026-03-11,region,EU,APAC
+42,2026-03-12,customer_name,Old Name,Ines Liu
+132,2026-03-18,customer_name,Old Name,Priya Abara
+277,2026-03-20,region,LATAM,EU
+34,2026-03-21,customer_name,Old Name,Noor Park
+121,2026-03-22,customer_name,Old Name,Wei Cohen
+446,2026-03-31,customer_email,old446@x.example,user446@theworldshop.example
+34,2026-04-03,customer_name,Old Name,Mara Liu
+41,2026-04-03,segment,bronze,gold
+418,2026-04-04,customer_email,old418@x.example,user418@theworldshop.example
+150,2026-04-06,region,APAC,LATAM
+266,2026-04-07,segment,bronze,silver
+76,2026-04-08,customer_name,Old Name,Dev Shah
+102,2026-04-09,segment,gold,silver
+246,2026-04-09,customer_email,old246@x.example,user246@theworldshop.example
+90,2026-04-16,region,APAC,NA
+426,2026-04-16,segment,silver,gold
+448,2026-04-16,customer_name,Old Name,Priya Cohen
+37,2026-04-18,segment,silver,gold
+407,2026-04-20,region,EU,APAC
+388,2026-04-21,segment,gold,bronze
+428,2026-04-22,segment,gold,bronze
+150,2026-04-23,customer_email,old150@x.example,user150@theworldshop.example
+36,2026-04-24,region,APAC,LATAM
+49,2026-04-25,customer_email,old49@x.example,user49@theworldshop.example
+130,2026-04-25,customer_name,Old Name,Ines Roy
+34,2026-04-26,customer_email,old34@x.example,user34@theworldshop.example
+343,2026-04-27,customer_name,Old Name,Sara Silva
+90,2026-04-29,customer_name,Old Name,Priya Abara
+310,2026-04-29,customer_name,Old Name,Wei Fox
+388,2026-05-03,customer_email,old388@x.example,user388@theworldshop.example
+453,2026-05-03,customer_email,old453@x.example,user453@theworldshop.example
+343,2026-05-06,customer_name,Old Name,Tom Fox
+132,2026-05-10,region,EU,NA
+310,2026-05-14,customer_email,old310@x.example,user310@theworldshop.example
+162,2026-05-16,customer_email,old162@x.example,user162@theworldshop.example
+425,2026-05-17,customer_name,Old Name,Priya Cohen
+102,2026-05-19,customer_name,Old Name,Ravi Fox
+162,2026-05-23,segment,bronze,gold
+51,2026-05-24,customer_email,old51@x.example,user51@theworldshop.example
+3,2026-05-25,region,NA,LATAM
+219,2026-05-25,segment,silver,bronze
+371,2026-05-25,region,APAC,EU
+304,2026-05-26,segment,gold,bronze
+50,2026-05-27,customer_name,Old Name,Ravi Ito
+301,2026-05-27,customer_email,old301@x.example,user301@theworldshop.example

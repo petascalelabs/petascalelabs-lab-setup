@@ -1,0 +1,16 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: petascale-parquet-p2-lab:local
+    container_name: petascale-parquet-p2-lab
+    working_dir: /work
+    volumes:
+      - ./work:/work
+      - ./data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "python -c 'import pyarrow, duckdb, pyarrow.parquet.encryption' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 12

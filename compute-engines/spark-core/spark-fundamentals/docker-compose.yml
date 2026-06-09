@@ -1,0 +1,25 @@
+services:
+  spark:
+    image: bitnami/spark:3.5
+    container_name: petascale-spark-fundamentals
+    environment:
+      - SPARK_MODE=master
+      - SPARK_RPC_AUTHENTICATION_ENABLED=no
+      - SPARK_RPC_ENCRYPTION_ENABLED=no
+      - SPARK_LOCAL_STORAGE_ENCRYPTION_ENABLED=no
+      - SPARK_SSL_ENABLED=no
+    ports:
+      - "${SPARK_UI_PORT:-4040}:4040"
+      - "${SPARK_MASTER_PORT:-7077}:7077"
+      - "${SPARK_MASTER_UI_PORT:-8080}:8080"
+    volumes:
+      - ./data:/data:ro
+      - workspace:/workspace
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /opt/bitnami/spark/bin/spark-shell"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  workspace:

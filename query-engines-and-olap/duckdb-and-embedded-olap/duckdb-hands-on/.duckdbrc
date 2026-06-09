@@ -1,0 +1,17 @@
+-- Auto-loaded by the DuckDB CLI on startup inside the lab container.
+-- Makes both ./data/*.parquet and s3://tws/... examples work out of the box.
+.mode duckbox
+LOAD httpfs;
+LOAD iceberg;
+-- Let iceberg_scan('<dir>') find the latest metadata (Lesson 6 dir-form scans).
+SET unsafe_enable_version_guessing = true;
+-- The lab MinIO acts as S3. Lessons that read s3://tws/... use this secret.
+CREATE OR REPLACE SECRET minio (
+  TYPE s3,
+  KEY_ID 'minioadmin',
+  SECRET 'minioadmin',
+  ENDPOINT 'minio:9000',
+  URL_STYLE 'path',
+  USE_SSL false,
+  REGION 'us-east-1'
+);
